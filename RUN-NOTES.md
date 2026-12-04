@@ -25,10 +25,11 @@
 - [x] headless playtest (playtest-node.mjs, seeds 7/11/42/99/123): hunter WINS 5/5 (40.4–44.7 s, score ~2270–2300, 12/12 sites, 0 hits, fuel ~66 left); greedy (never dodges) DIES 3/5 (seeds 42/99/123, ~28–32 s, hull breach), wins 2/5; idle LOSES 5/5 (hull breach 52–144 s, or window close). Deterministic: same seed twice = identical score/outcome/log hash on every seed.
 - [x] screenshots 4× (1280×720 JPEG): 1-cover 49,187 B, 2-title 37,138 B, 3-scan 50,651 B, 4-end 31,016 B — all ≤256 KiB. Viewed: cover shows HUD + log + minimap + Pale Garden at 11/12 sites; title shows the panel + Keth-3/Harbor Light/Brine Moon; scan shows the expanding ring + "+25 FUEL +20 DATA" + log; end shows the MISSION OVER debrief (score breakdown + restart). Minor: a couple of site labels clip at screen edges (Hollow Star over the hint line, Voss Prime at the right edge) — cosmetic only.
 - [x] 0 console errors, 0 external requests (shoot.mjs live smoke test: title, canvas, status "Playing…" all good).
-- [x] kit check: (to fill — run after push)
+- [x] kit check (5 Dec ~10:05 WITA, against commit b97e0c20): **4 passed, 1 failed, 15 skipped, 5 at-submission**. Passed: competition_open (now between opening and deadline), snapshot (25 files, 303,108 bytes, within caps), license_osi (MIT), entrypoint (main.ts → node22). Failed: transcripts_present — no bundle yet (parent's step). Skipped: all transcript checks (no session to read) + prerequisites/strategy_note/committed_secret. At-submission checks (site verifies at submit; all satisfied): repo public, owner.json committed, repo created 2026-12-04T16:53:53Z after the opening, commit pushed, files differ from other entries. Authorship note without transcripts: 0/1369 counted, 238 kit starter lines left out (vendor file + shared main.ts/serve.ts structure) — the game sources were all written fresh in this session, so the authored share should read high once the bundle is in.
 - [x] main.ts two runs byte-identical dossier (279,431 B, schema makefun/dossier/v1, cover 0, 4 images, text 53,195 B < 160 KiB cap; game 52,370 B / 12 files < 48 MiB / 993 files), 0.20 s and 0.24 s per run — far under 60 s.
 
 ## Submission (parent's job — do NOT submit from this build)
 - Repo: https://github.com/Kabantuhi/best-space-exploration-game-01
-- Commit: (to fill)
+- Commit: b97e0c20847b36d7551a64c6fb96b5dbbdcded9f (public, created 2026-12-04T16:53:53Z after opening, homepage + topic makefun set, .makefun/owner.json wallet AkQK2o…)
+- Kit check: 4 passed / 1 failed (transcripts_present — needs the bundle) / 15 skipped / 5 at-submission
 - Submission id: (to fill)
